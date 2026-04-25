@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>装个软件 | Windows 软件目录</title>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --paper: #ffffff;
+      --ink: #172033;
+      --muted: #667085;
+      --line: #dce4ef;
+      --brand: #1677ff;
+      --brand-dark: #075bbd;
+      --green: #18966a;
+      --red: #d93025;
+      --shadow: 0 18px 48px rgba(23, 32, 51, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:focus-visible {
+      outline: 3px solid rgba(22, 119, 255, 0.32);
+      outline-offset: 3px;
+    }
+
+    .page {
+      max-width: 640px;
+      min-height: 100vh;
+      margin: 0 auto;
+      background: var(--paper);
+      box-shadow: var(--shadow);
+    }
+
+    .banner {
+      padding: 38px 22px 34px;
+      color: #fff;
+      background:
+        linear-gradient(135deg, rgba(22, 119, 255, 0.95), rgba(24, 150, 106, 0.92)),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='260' viewBox='0 0 640 260'%3E%3Cg fill='none' stroke='%23fff' stroke-opacity='.18' stroke-width='2'%3E%3Crect x='42' y='46' width='150' height='88' rx='8'/%3E%3Crect x='224' y='46' width='150' height='88' rx='8'/%3E%3Crect x='406' y='46' width='150' height='88' rx='8'/%3E%3Cpath d='M62 174h142M236 174h190M62 207h246M342 207h214'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: cover;
+      background-position: center;
+      text-align: center;
+    }
+
+    .brand {
+      margin: 0;
+      font-size: 30px;
+      line-height: 1.2;
+      letter-spacing: 0;
+    }
+
+    .tagline {
+      margin: 10px auto 0;
+      max-width: 24em;
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 14px;
+    }
+
+    .content {
+      padding: 18px 16px 34px;
+    }
+
+    .header-title {
+      padding: 4px 0 18px;
+      text-align: center;
+      color: var(--green);
+      font-size: 17px;
+      font-weight: 800;
+    }
+
+    .quick-links {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 14px;
+      background: #fbfdff;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .quick-links a {
+      color: var(--brand-dark);
+      font-weight: 700;
+    }
+
+    .quick-links a:hover {
+      text-decoration: underline;
+    }
+
+    .section-title {
+      position: relative;
+      margin: 28px 0 15px;
+      text-align: center;
+      color: var(--red);
+      font-size: 16px;
+      font-weight: 800;
+    }
+
+    .section-title span {
+      position: relative;
+      z-index: 1;
+      padding: 0 14px;
+      background: var(--paper);
+    }
+
+    .section-title::before {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 8%;
+      right: 8%;
+      height: 1px;
+      background: #efb4ae;
+    }
+
+    .software-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+
+    .software-table th {
+      padding: 10px 12px;
+      border: 1px solid var(--line);
+      background: #f4f6f9;
+      color: var(--ink);
+      text-align: left;
+      font-weight: 800;
+    }
+
+    .software-table td {
+      border: 1px solid var(--line);
+      padding: 0;
+    }
+
+    .software-link {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 12px;
+      min-height: 54px;
+      align-items: center;
+      padding: 12px;
+      color: var(--brand-dark);
+      cursor: pointer;
+      transition: background 180ms ease, color 180ms ease;
+    }
+
+    .software-link:hover {
+      background: #f2f7ff;
+      text-decoration: none;
+    }
+
+    .software-name {
+      display: block;
+      font-weight: 800;
+    }
+
+    .software-desc {
+      display: block;
+      margin-top: 2px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 400;
+    }
+
+    .software-tag {
+      border-radius: 999px;
+      padding: 3px 8px;
+      background: #eaf4ff;
+      color: var(--brand-dark);
+      font-size: 12px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .footer-note {
+      margin-top: 24px;
+      padding: 14px;
+      border-radius: 8px;
+      background: #fff8e8;
+      color: #76530b;
+      font-size: 13px;
+    }
+
+    @media (max-width: 480px) {
+      .page { box-shadow: none; }
+      .banner { padding: 34px 18px 30px; }
+      .brand { font-size: 28px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="banner">
+      <h1 class="brand">装个软件</h1>
+      <p class="tagline">提供常用软件目录、安装包信息和清晰安装步骤</p>
+    </header>
+
+    <section class="content">
+      <div class="header-title">Windows | 软件目录</div>
+
+      <div class="quick-links">
+        [下载方法]：点击查看<br>
+        [远程安装]：点击查看<br>
+        [问题咨询]：点击查看
+      </div>
+
+      <h2 class="section-title"><span>办公软件</span></h2>
+      <table class="software-table" aria-label="办公软件目录">
+        <tr>
+          <th>PDF 工具</th>
+        </tr>
+        <tr>
+          <td>
+            <a class="software-link" href="detail.html?app=pdf">
+              <span>
+                <span class="software-name">Solid Converter PDF 9.1</span>
+                <span class="software-desc">PDF 转 Word、表格提取、图片提取</span>
+              </span>
+              <span class="software-tag">教程</span>
+            </a>
+          </td>
+        </tr>
+      </table>
+
+      <div class="footer-note">
+        提示：当前目录和链接是基础版本。后续新增软件时，只需要增加一行目录链接，并在详情页的数据里补一条软件信息。
+      </div>
+    </section>
+  </main>
+</body>
+</html>
